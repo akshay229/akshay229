@@ -1,4 +1,10 @@
-## Hi there 👋
+### 👋 Hi, I’m Akshay Kapoor
+
+- 💼 Business Analyst with a passion for automation and AI
+- 🛠️ Recently built a no-code GPT-powered **Smart SOP Assistant**
+- 🌱 Currently learning how to combine low-code tools with AI
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshaykapoorprofile/)
+
 
 <!--
 **akshay229/akshay229** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
