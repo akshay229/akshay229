@@ -1,22 +1,26 @@
-### 👋 Hi, I’m Akshay Kapoor
+## Hi, I'm Akshay 👋
 
-- 💼 Business Analyst with a passion for automation and AI
-- 🛠️ Recently built a no-code GPT-powered **Smart SOP Assistant**
-- 🌱 Currently learning how to combine low-code tools with AI
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/akshaykapoorprofile/)
+**Business Analyst | Product Builder | AI-Assisted Development**
 
+I'm passionate about turning business problems and ideas into practical software solutions.
 
-<!--
-**akshay229/akshay229** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build real-world applications using AI-assisted development, taking them from requirements and feature planning through development, testing, deployment, and continuous improvement.
 
-Here are some ideas to get you started:
+### What I bring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Business requirements and analysis
+- Process improvement and problem-solving
+- Product thinking and feature prioritization
+- AI-assisted application development
+- Functional testing and quality assurance
+- End-to-end product ownership
+
+### Featured Projects
+
+- **[Think First](https://github.com/akshay229/think-first)** – A critical thinking game with 300 questions and three challenge modes.
+- **[The Daily Brief AI](https://github.com/akshay229/the-daily-brief-ai)** – An AI-focused digital newspaper application.
+- **[EatSharp Health](https://github.com/akshay229/eatsharp-health)** – A mobile-friendly health tracking application.
+
+I enjoy understanding how software works, how users interact with it, and how technology can solve real problems.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/akshaykapoorprofile/)
